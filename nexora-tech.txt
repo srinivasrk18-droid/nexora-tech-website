@@ -1,0 +1,21 @@
+nexora-tech/
+│
+├── index.html
+├── about.html
+├── services.html
+├── projects.html
+├── contact.html
+│
+├── assets/
+│   ├── css/
+│   │   └── style.css
+│   │
+│   ├── js/
+│   │   └── main.js
+│   │
+│   └── images/
+│       └── (add your images here)
+│
+├── _headers
+├── _redirects
+└── README.md
